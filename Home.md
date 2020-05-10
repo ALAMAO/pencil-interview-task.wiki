@@ -6,7 +6,7 @@
 - **A**ngelico: Backend Engineer
 - **O**sbert: AI Engineer
 
-*Roles taken in this task are not indicative of the roles that we will take on for the Final Year Project.
+*_Roles taken in this task are not indicative of the roles that we will take on for the Final Year Project._
 
 ## The Mission
 ### Main
